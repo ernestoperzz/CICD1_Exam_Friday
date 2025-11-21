@@ -15,8 +15,6 @@ public class GlobalExceptionHandler {
     public List<Error> handleValidationExceptions(MethodArgumentNotValidException ex) {
         List<Error> errors = new ArrayList<>();
         ex.getBindingResult().getAllErrors().forEach((error) -> {
-
-
         });
     }
 }
